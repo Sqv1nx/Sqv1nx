@@ -1,0 +1,69 @@
+<svg width="860" height="540" viewBox="0 0 860 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="860" height="540" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="859" height="539" rx="13.5" stroke="#1f2937"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="812" height="140" rx="10" fill="#090d13" stroke="#1b4332"/>
+  <text x="48" y="88" font-family="monospace" font-size="44" font-weight="bold" fill="#39d353" letter-spacing="4">SAV</text>
+  <text x="48" y="122" font-family="monospace" font-size="18" fill="#e6edf3">Jupyter Notebook developer</text>
+  <text x="48" y="148" font-family="monospace" font-size="13" fill="#8b949e">Earth  •  @sqv1nx</text>
+
+  <!-- About git log -->
+  <rect x="24" y="180" width="812" height="135" rx="10" fill="#090d13" stroke="#1b4332"/>
+  <text x="44" y="206" font-family="monospace" font-size="14" font-weight="bold" fill="#e6edf3">About <tspan fill="#8b949e" font-weight="normal">git log --graph</tspan></text>
+  <text x="44" y="234" font-family="monospace" font-size="12" fill="#8b949e">$ git log --graph --oneline --decorate</text>
+
+  <circle cx="50" cy="256" r="4" fill="#39d353"/>
+  <line x1="50" y1="260" x2="50" y2="274" stroke="#26a641" stroke-width="2"/>
+  <text x="64" y="260" font-family="monospace" font-size="12" fill="#39d353">97c7909 <tspan fill="#e6edf3">(HEAD -&gt; main) Writing Jupyter Notebook, C++, HTML</tspan></text>
+  <text x="780" y="260" font-family="monospace" font-size="12" fill="#8b949e">2026</text>
+
+  <circle cx="50" cy="278" r="4" fill="#26a641"/>
+  <line x1="50" y1="282" x2="50" y2="296" stroke="#006d32" stroke-width="2"/>
+  <text x="64" y="282" font-family="monospace" font-size="12" fill="#26a641">2398f9e <tspan fill="#e6edf3">116 contributions in the last year</tspan></text>
+  <text x="735" y="282" font-family="monospace" font-size="12" fill="#8b949e">last 12 months</text>
+
+  <circle cx="50" cy="300" r="4" fill="#006d32"/>
+  <text x="64" y="304" font-family="monospace" font-size="12" fill="#006d32">b42adec <tspan fill="#e6edf3">Longest streak: 9 days</tspan></text>
+  <text x="780" y="304" font-family="monospace" font-size="12" fill="#8b949e">2026</text>
+
+  <!-- Stats Card -->
+  <rect x="24" y="331" width="398" height="185" rx="10" fill="#090d13" stroke="#1b4332"/>
+  <text x="44" y="358" font-family="monospace" font-size="14" font-weight="bold" fill="#e6edf3">Activity <tspan fill="#8b949e" font-weight="normal">overview</tspan></text>
+
+  <text x="58" y="405" font-family="monospace" font-size="22" font-weight="bold" fill="#39d353">103</text>
+  <text x="58" y="425" font-family="monospace" font-size="11" fill="#8b949e">Commits</text>
+
+  <text x="148" y="405" font-family="monospace" font-size="22" font-weight="bold" fill="#26a641">5</text>
+  <text x="148" y="425" font-family="monospace" font-size="11" fill="#8b949e">PRs</text>
+
+  <text x="218" y="405" font-family="monospace" font-size="22" font-weight="bold" fill="#26a641">2</text>
+  <text x="218" y="425" font-family="monospace" font-size="11" fill="#8b949e">Issues</text>
+
+  <text x="288" y="405" font-family="monospace" font-size="22" font-weight="bold" fill="#26a641">3</text>
+  <text x="288" y="425" font-family="monospace" font-size="11" fill="#8b949e">Stars</text>
+
+  <text x="358" y="405" font-family="monospace" font-size="22" font-weight="bold" fill="#26a641">5</text>
+  <text x="358" y="425" font-family="monospace" font-size="11" fill="#8b949e">Repos</text>
+
+  <rect x="44" y="455" width="358" height="10" rx="5" fill="#161b22"/>
+  <rect x="44" y="455" width="233" height="10" rx="5" fill="#39d353"/>
+  <rect x="277" y="455" width="121" height="10" rx="0" fill="#26a641"/>
+  <rect x="398" y="455" width="4" height="10" rx="2" fill="#0e4429"/>
+
+  <!-- Languages Card -->
+  <rect x="438" y="331" width="398" height="185" rx="10" fill="#090d13" stroke="#1b4332"/>
+  <text x="458" y="358" font-family="monospace" font-size="14" font-weight="bold" fill="#e6edf3">Languages <tspan fill="#8b949e" font-weight="normal">by repository</tspan></text>
+
+  <rect x="458" y="385" width="12" height="12" rx="2" fill="#39d353"/>
+  <text x="480" y="395" font-family="monospace" font-size="13" fill="#e6edf3">Jupyter Notebook</text>
+  <text x="770" y="395" font-family="monospace" font-size="13" fill="#8b949e">65%</text>
+
+  <rect x="458" y="415" width="12" height="12" rx="2" fill="#26a641"/>
+  <text x="480" y="425" font-family="monospace" font-size="13" fill="#e6edf3">C++</text>
+  <text x="770" y="425" font-family="monospace" font-size="13" fill="#8b949e">34%</text>
+
+  <rect x="458" y="445" width="12" height="12" rx="2" fill="#0e4429"/>
+  <text x="480" y="455" font-family="monospace" font-size="13" fill="#e6edf3">HTML</text>
+  <text x="770" y="455" font-family="monospace" font-size="13" fill="#8b949e">1%</text>
+</svg>
